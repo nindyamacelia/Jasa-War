@@ -238,7 +238,7 @@ function Navbar({ path }: { path: string }) {
           <span className="logo-mark">
             {logoFailed
               ? <span aria-hidden="true" className="grid size-full place-items-center bg-[var(--navy)] text-sm font-bold text-white">JP</span>
-              : <Image src="/jokimpul/logo.jpg" alt="" width={44} height={44} onError={() => setLogoFailed(true)} />}
+              : <Image src="/logo.jpg" alt="" width={44} height={44} onError={() => setLogoFailed(true)} />}
           </span>
           <span>
             <strong>{BRAND_NAME}</strong>
@@ -340,7 +340,7 @@ function PhotoFade({ theater = false }: { theater?: boolean }) {
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
       {failed
         ? <div className="absolute inset-0 bg-linear-to-br from-[var(--navy)] to-[var(--page)]" />
-        : <Image src={theater ? "/jokimpul/featured.jpg" : "/jokimpul/theater.jpg"} alt="" fill
+        : <Image src={theater ? "/featured.jpg" : "/theater.jpg"} alt="" fill
             sizes="100vw" className={theater ? "object-cover object-[center_85%]" : "object-cover object-[center_60%]"}
             preload onError={() => setFailed(true)} />}
       <div className={`absolute inset-0 ${theater ? "bg-[#14245a]/35" : "bg-slate-950/45"}`} />
