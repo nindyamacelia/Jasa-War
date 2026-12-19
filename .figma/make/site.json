@@ -1,0 +1,10 @@
+{
+  "description": "JKT48 fans can request ticket-warring for events, track order progress, and view service prices, paying only after tickets are secured.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
