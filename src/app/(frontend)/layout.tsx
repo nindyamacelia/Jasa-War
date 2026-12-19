@@ -14,7 +14,7 @@ const title = makeSiteSettings.title ?? defaultTitle
 const description =
   makeSiteSettings.description ??
   "Jasa joki tiket JKT48. Bayar jasa setelah tiket berhasil didapat."
-const favicon = "/logo.jpg"
+const favicon = "/jokimpul/logo.jpg"
 const socialImage = makeSiteSettings.openGraph?.image
 const googleAnalyticsId = sanitizeHtmlAttribute(
   makeSiteSettings.analytics?.googleAnalyticsId,
